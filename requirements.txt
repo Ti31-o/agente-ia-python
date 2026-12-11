@@ -1,0 +1,3 @@
+# O projeto usa apenas a biblioteca padrão do Python (sem dependências externas).
+# A chamada à API do Gemini é feita por HTTP com urllib.
+# Não há nada para instalar.
